@@ -682,7 +682,7 @@
         <div class="estate-intro">
           <article class="careeros-copy">
             <span class="tag">Active development · working foundation</span>
-            <h3>One headquarters. Seven specialist agents.</h3>
+            <h3>One headquarters. A specialized AI workforce.</h3>
             <p><strong>Role:</strong> Founder, Product Designer &amp; Systems Architect</p>
             <p>I designed the Estate around a real operational problem: managing multiple entrepreneurial and technical projects without losing context, duplicating work or giving automation unrestricted authority. Each specialist has a defined remit; Juju coordinates the work while I retain ownership of priorities and approvals.</p>
             <ul class="bullets careeros-list">
@@ -690,14 +690,14 @@
               <li>Specialist workspaces, bounded assignments, independent quality review and decision history.</li>
               <li>Modular operating departments for projects, commercial operations, governance, research and financial intelligence.</li>
             </ul>
-            <div class="careeros-badges"><span>Multi-Agent Orchestration</span><span>Human Approval</span><span>Cloudflare Workers + D1</span><span>Private Python Worker</span><span>OpenClaw Integration Design</span><span>PWA</span></div>
+            <div class="careeros-badges"><span>Multi-Agent Orchestration</span><span>Human Approval</span><span>Cloudflare Workers + D1</span><span>Private Python Worker</span><span>TypeScript</span><span>SQL</span><span>OpenClaw</span><span>Ollama</span><span>API Design</span><span>Idempotency &amp; Leases</span><span>PWA</span></div>
           </article>
           <figure class="estate-reference">
             <img src="images/estate-command-center.webp" class="clickable-img" alt="Original Wren Collective Sovereign Estate design reference presenting the seven specialists and product ecosystem" loading="lazy" />
             <figcaption>Original command-center and ecosystem concept artwork. Visual design target, not a production dashboard screenshot.</figcaption>
           </figure>
         </div>
-        <div class="estate-subheading"><p class="eyebrow">The Wren Collective</p><h3>Meet the agents</h3><p>Seven role-defined specialists designed to work as a coordinated team, not seven isolated chatbots.</p></div>
+        <div class="estate-subheading"><p class="eyebrow">The Wren Collective</p><h3>Meet the agents</h3><p>The seven founding specialists are designed to work as a coordinated team. Vera uses a separate interface within the broader AI ecosystem.</p></div>
         <div class="estate-agent-grid">
           <article class="estate-agent estate-lead">
             <img src="images/estate-juju.webp" alt="Juju, original Sovereign Estate character concept" loading="lazy" class="clickable-img" />
@@ -728,6 +728,11 @@
             <div><h4>Aurelia</h4><p class="estate-role">Financial Intelligence &amp; Portfolio Research</p><p>Evaluates business opportunities, portfolio research and growth scenarios. Produces research and decision support; live financial access and transactions are not enabled.</p></div>
           </article>
         </div>
+        <div class="estate-subheading"><p class="eyebrow">Separate AI interface</p><h3>Vera</h3></div>
+        <article class="snapshot-card">
+          <h4>Independent agent interface</h4>
+          <p>Alongside the seven founding Estate specialists, Vera operates through her own dedicated interface. This is a separate user-facing AI product surface, not an additional workstation in the Estate dashboard. Cross-interface automation and shared state are not claimed as verified integrations.</p>
+        </article>
         <div class="bot-workflow-panel">
           <div class="workflow-header"><div><p class="eyebrow">Orchestration &amp; Governance</p><h3>How the Estate works</h3></div><p>Owner direction flows through an auditable coordination layer to specialist execution and back for review.</p></div>
           <div class="bot-flow">
@@ -748,13 +753,41 @@
           <article class="snapshot-card"><h4>Chronicle · Intelligence</h4><p>Historical events, release context and requirements traceability.</p></article>
           <article class="snapshot-card"><h4>Security &amp; Governance</h4><p>Independent review, audit events, restricted routes and recovery planning.</p></article>
         </div>
-        <div class="estate-subheading"><h3>Technical architecture &amp; delivery status</h3></div>
+        <div class="estate-subheading"><p class="eyebrow">Systems architecture</p><h3>Control plane, execution layer &amp; data model</h3></div>
         <div class="estate-architecture" aria-label="Estate technical architecture">
           <div><strong>Browser / PWA</strong><small>Role workspaces and command center</small></div><span aria-hidden="true">→</span>
           <div><strong>Cloudflare Worker</strong><small>Authenticated routes and action gateway</small></div><span aria-hidden="true">→</span>
           <div><strong>Cloudflare D1</strong><small>Tasks, approvals, messages, audit records</small></div><span aria-hidden="true">↔</span>
           <div><strong>Private worker</strong><small>Leases, execution, artifact receipts; model runtime integration</small></div>
         </div>
+        <div class="estate-subheading"><p class="eyebrow">Technical case study</p><h3>Engineering beyond the chat interface</h3><p>Designed the Estate as a modular AI application with a durable business control plane and independent execution processes, rather than relying on an LLM conversation as the system of record.</p></div>
+        <div class="estate-departments">
+          <article class="snapshot-card"><h4>AI orchestration &amp; model integration</h4><p>Role-specific agent identities, OpenClaw execution and local Ollama model paths. Juju converts an owner objective into a persisted plan with specialist assignments; deterministic routing is the current foundation, with validated model-assisted planning a next-stage enhancement.</p></article>
+          <article class="snapshot-card"><h4>Backend &amp; distributed execution</h4><p>TypeScript Cloudflare Worker APIs and separate Python execution workers. Conditional task claims, durable task state, chat-job lease tokens and guarded completion support asynchronous execution without making the browser or model authoritative.</p></article>
+          <article class="snapshot-card"><h4>Database design &amp; traceability</h4><p>Cloudflare D1 relational SQL schema with versioned migrations. Links projects, requirements, plans, assignments, approvals, conversations, action receipts, artifacts and audit events so operational decisions can be reconstructed.</p></article>
+          <article class="snapshot-card"><h4>Reliable automation</h4><p>Idempotent action IDs and scheduled-run keys reduce duplicate actions. Engineering priorities include stale lease recovery, retry semantics, fail-closed pause controls and independently verified artifact receipts.</p></article>
+          <article class="snapshot-card"><h4>Security &amp; AI governance</h4><p>Separate owner, worker and technician authentication boundaries; limited agent action gateway, independent Onyx review and explicit owner approval for consequential actions. Project-scoped memory isolation and complete approval enforcement remain acceptance targets.</p></article>
+          <article class="snapshot-card"><h4>Frontend &amp; systems integration</h4><p>Modular HTML, CSS and JavaScript interface, PWA shell, API-backed workspace state and separate role interfaces. Operational records drive the UI; optional immersive visualization is deferred until the data and execution contracts are stable.</p></article>
+        </div>
+        <div class="estate-subheading"><h3>Technical stack &amp; transferable skills</h3></div>
+        <div class="estate-departments">
+          <article class="snapshot-card"><h4>Languages &amp; data</h4><p>TypeScript, JavaScript, Python, SQL, HTML/CSS; relational modeling, migrations, JSON contracts and structured execution receipts.</p></article>
+          <article class="snapshot-card"><h4>Cloud &amp; AI runtime</h4><p>Cloudflare Workers, D1, PWA, OpenClaw, Ollama, private local execution and authenticated API integration.</p></article>
+          <article class="snapshot-card"><h4>Software delivery</h4><p>Source review, incremental implementation, versioned handoffs, local sandbox development, preflight/regression checks, acceptance criteria, dependency decisions and rollback planning.</p></article>
+        </div>
+        <div class="estate-subheading"><h3>Engineering decisions &amp; trade-offs</h3></div>
+        <div class="training-grid estate-status">
+          <article class="training-card"><h3>Reuse before rebuilding</h3><p>Retain the existing D1 control plane and worker contracts. Harden the task system rather than adding a second database or a competing orchestration engine before the first execution workflow is proven.</p></article>
+          <article class="training-card"><h3>Evidence over model claims</h3><p>Model output is a proposal or research result, not proof of completion. Local artifacts have SHA-256 registration; full cloud-side integrity validation and evidence-based review are ongoing work.</p></article>
+          <article class="training-card"><h3>Keep execution separate</h3><p>The interface presents operational state, while application logic authorizes actions and the private worker handles execution. This separation supports model flexibility, restricted permissions and maintainability.</p></article>
+        </div>
+        <div class="estate-subheading"><h3>Testing &amp; operational acceptance</h3><p>Defined a production-shaped vertical slice and failure-mode tests to establish reliable AI-assisted execution before expanding autonomy.</p></div>
+        <div class="estate-departments">
+          <article class="snapshot-card"><h4>Source-verified foundations</h4><p>Conditional lease claims, guarded chat completion, action and schedule idempotency, persistent approvals, audit records, local artifact hashing and recovery tooling.</p></article>
+          <article class="snapshot-card"><h4>Acceptance test design</h4><p>Competing worker claims, duplicate intake/completion, stale lease and retry recovery, invalid evidence, pause behavior, permission rejection and project memory isolation.</p></article>
+          <article class="snapshot-card"><h4>End-to-end validation gate</h4><p>One real instruction must produce a plan, a specialist assignment, a worker lease, genuine execution, verifiable evidence and independent review when required. Full authenticated production acceptance is not claimed.</p></article>
+        </div>
+        <div class="estate-subheading"><h3>Project delivery status</h3></div>
         <div class="training-grid estate-status">
           <article class="training-card"><h3>Implemented foundation</h3><p>Worker/D1 state model, scoped owner and worker routes, task and approval records, schedules, worker leases, artifacts, persistent project/conversation routes, PWA shell and seven asset-backed agent spaces are present in the source snapshot.</p></article>
           <article class="training-card"><h3>In validation</h3><p>Production-shaped worker acceptance, live model-backed conversations, proactive communication, memory isolation and full visual integration remain in development. The dashboard-first phase precedes immersive 3D work.</p></article>
