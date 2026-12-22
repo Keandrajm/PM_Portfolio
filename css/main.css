@@ -1787,3 +1787,37 @@ figure:hover {
     bottom: 14px;
   }
 }
+
+/* Wren product case studies and Sovereign Estate agent build */
+.wren-project-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;}
+.wren-project-grid .project-card {min-width:0;padding:24px;}
+.wren-project-image {margin:0;overflow:hidden;border-radius:8px;background:#f4f1e9;}
+.wren-project-image img {width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;display:block;}
+.wren-project-image figcaption {font-size:.84rem;padding:10px 12px;}
+.estate-intro {display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:26px;align-items:start;}
+.estate-reference {margin:0;min-width:0;border:1px solid rgba(210,183,124,.3);border-radius:10px;overflow:hidden;background:rgba(255,255,255,.045);}
+.estate-reference img {display:block;width:100%;height:auto;max-height:650px;object-fit:contain;background:#0d1f18;}
+.estate-reference figcaption {color:rgba(233,228,208,.85);padding:12px 16px;font-size:.9rem;}
+.estate-subheading {margin:36px 0 18px;}
+.estate-subheading h3 {color:var(--cream);margin:0 0 8px;}
+.estate-agent-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;}
+.estate-agent {border:1px solid rgba(210,183,124,.25);border-radius:10px;overflow:hidden;background:#14281f;display:flex;flex-direction:column;min-width:0;}
+.estate-agent > img {width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:center 35%;display:block;}
+.estate-agent > div {padding:20px;}
+.estate-agent h4 {color:#d2b77c;font-size:1.45rem;margin:0 0 6px;}
+.estate-agent p {color:rgba(233,228,208,.88);margin:0;}
+.estate-agent .estate-role {font-weight:700;color:#fff3d4;margin-bottom:8px;}
+.estate-lead {grid-column:1/-1;display:grid;grid-template-columns:minmax(180px,280px) minmax(0,1fr);align-items:center;}
+.estate-lead > img {height:260px;aspect-ratio:auto;object-fit:cover;object-position:50% 38%;}
+.estate-lead > div {padding:30px;}
+.estate-departments {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;}
+.estate-departments .snapshot-card {margin:0;}
+.estate-architecture {display:flex;align-items:stretch;gap:9px;margin-bottom:20px;}
+.estate-architecture > div {flex:1;min-width:0;border:1px solid rgba(210,183,124,.26);background:rgba(255,255,255,.07);border-radius:8px;padding:18px 14px;display:flex;flex-direction:column;gap:5px;}
+.estate-architecture strong {color:#e9d09d;}
+.estate-architecture small {color:rgba(233,228,208,.85);font-size:.9rem;}
+.estate-architecture > span {color:#d2b77c;align-self:center;font-size:1.5rem;}
+.estate-status .training-card {color:var(--deep-green);}
+.estate-note {font-size:.9rem;color:rgba(233,228,208,.8);margin-top:20px;}
+@media (max-width:1000px){.wren-project-grid,.estate-agent-grid,.estate-departments {grid-template-columns:repeat(2,minmax(0,1fr));}.estate-intro {grid-template-columns:1fr;}.estate-architecture {flex-wrap:wrap;}.estate-architecture > div {flex-basis:35%;}}
+@media (max-width:680px){.wren-project-grid,.estate-agent-grid,.estate-departments {grid-template-columns:1fr;}.estate-lead {display:flex;}.estate-lead > img {height:auto;aspect-ratio:4/3;}.estate-lead > div {padding:20px;}.estate-architecture {flex-direction:column;}.estate-architecture > span {transform:rotate(90deg);}.estate-reference img {max-height:none;}}
