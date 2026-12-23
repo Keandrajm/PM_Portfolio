@@ -1824,7 +1824,7 @@ figure:hover {
 
 /* Consistent eight-agent portfolio dossiers */
 .estate-profile-grid {grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:stretch;}
-.estate-profile > .estate-profile-media {padding:0;display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(210,183,124,.24);}
+.estate-profile > .estate-profile-media {padding:0;display:block;background:rgba(210,183,124,.24);}
 .estate-profile-media figure {margin:0;min-width:0;background:#0d1f18;}
 .estate-profile-media img {width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 35%;display:block;}
 .estate-profile-media figcaption {padding:7px 12px;font-size:.76rem;color:#e9e4d0;background:#14281f;}
