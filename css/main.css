@@ -1837,3 +1837,17 @@ figure:hover {
 .estate-profile .estate-profile-extra {font-size:.83rem;margin-top:14px;}
 .estate-profile-extra a {color:#d2b77c;text-decoration:underline;}
 @media(max-width:760px){.estate-profile-grid {grid-template-columns:1fr;gap:18px;}.estate-profile > .estate-profile-body {padding:18px;}}
+
+/* Maintain readable contrast within the dark Estate case study. */
+#estate .estate-departments .snapshot-card,
+#estate .estate-status .training-card {
+  background:#192e24;
+  border:1px solid rgba(210,183,124,.29);
+  color:#f4efdf;
+  box-shadow:none;
+}
+#estate .estate-departments .snapshot-card {justify-content:flex-start;gap:10px;min-height:0;}
+#estate .estate-departments .snapshot-card h4,
+#estate .estate-status .training-card h3 {color:#e6cb90;margin:0 0 6px;}
+#estate .estate-departments .snapshot-card p,
+#estate .estate-status .training-card p {color:#e9e4d0;margin:0;line-height:1.6;}
