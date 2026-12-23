@@ -1821,3 +1821,19 @@ figure:hover {
 .estate-note {font-size:.9rem;color:rgba(233,228,208,.8);margin-top:20px;}
 @media (max-width:1000px){.wren-project-grid,.estate-agent-grid,.estate-departments {grid-template-columns:repeat(2,minmax(0,1fr));}.estate-intro {grid-template-columns:1fr;}.estate-architecture {flex-wrap:wrap;}.estate-architecture > div {flex-basis:35%;}}
 @media (max-width:680px){.wren-project-grid,.estate-agent-grid,.estate-departments {grid-template-columns:1fr;}.estate-lead {display:flex;}.estate-lead > img {height:auto;aspect-ratio:4/3;}.estate-lead > div {padding:20px;}.estate-architecture {flex-direction:column;}.estate-architecture > span {transform:rotate(90deg);}.estate-reference img {max-height:none;}}
+
+/* Consistent eight-agent portfolio dossiers */
+.estate-profile-grid {grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:stretch;}
+.estate-profile > .estate-profile-media {padding:0;display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(210,183,124,.24);}
+.estate-profile-media figure {margin:0;min-width:0;background:#0d1f18;}
+.estate-profile-media img {width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 35%;display:block;}
+.estate-profile-media figcaption {padding:7px 12px;font-size:.76rem;color:#e9e4d0;background:#14281f;}
+.estate-profile > .estate-profile-body {padding:22px;}
+.estate-profile .estate-role {margin-bottom:5px;}
+.estate-profile .estate-profile-domain {font-size:.86rem;color:#d2b77c;line-height:1.45;}
+.estate-profile-details {margin:16px 0 0;}
+.estate-profile-details dt {font-size:.88rem;font-weight:700;color:#f4e4bc;margin-top:13px;}
+.estate-profile-details dd {margin:4px 0 0;color:rgba(233,228,208,.88);font-size:.92rem;line-height:1.6;overflow-wrap:anywhere;}
+.estate-profile .estate-profile-extra {font-size:.83rem;margin-top:14px;}
+.estate-profile-extra a {color:#d2b77c;text-decoration:underline;}
+@media(max-width:760px){.estate-profile-grid {grid-template-columns:1fr;gap:18px;}.estate-profile > .estate-profile-body {padding:18px;}}

@@ -9,7 +9,7 @@
   />
   <title>Keandra Morris | Operations Project Manager Portfolio</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230d1f18'/%3E%3Ctext x='32' y='39' text-anchor='middle' font-family='Arial,sans-serif' font-size='20' font-weight='700' fill='%23d2b77c'%3EKM%3C/text%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="css/main.css?v=20261222-01" />
+  <link rel="stylesheet" href="css/main.css?v=20261222-06" />
 </head>
 
 <body>
@@ -697,63 +697,130 @@
             <figcaption>Updated eight-agent Wren Collective concept artwork, including Vera and her dedicated interface. Design reference, not a production dashboard screenshot.</figcaption>
           </figure>
         </div>
-        <div class="estate-subheading"><p class="eyebrow">The Wren Collective</p><h3>Meet the agents</h3><p>The seven founding specialists and Vera (R6) form the broader Wren Collective. Vera leads editorial refinement through her separate Refinement Salon interface.</p></div>
-        <div class="estate-agent-grid">
-          <article class="estate-agent estate-lead">
-            <img src="images/estate-juju.webp" alt="Juju, original Sovereign Estate character concept" loading="lazy" class="clickable-img" />
-            <div><h4>Juju</h4><p class="estate-role">Operations Manager &amp; Orchestrator</p><p>Receives owner requests, translates goals into execution plans, delegates to specialized agents, tracks dependencies and brings decisions or approvals back to the owner.</p></div>
+        <div class="estate-subheading"><p class="eyebrow">The Wren Collective</p><h3>Meet the agents</h3><p>Eight role profiles: six product-workflow agents, Aurelia's isolated founder-invoked research workspace and Vera's separate Refinement Salon. Profiles describe intended role contracts and pilot capabilities; the artwork represents design concepts, not deployed interface screenshots.</p></div>
+        <div class="estate-agent-grid estate-profile-grid">
+          <article id="juju" class="estate-agent estate-profile">
+            <div class="estate-profile-media">
+              <figure><img src="images/estate-juju.webp" alt="Juju character portrait" loading="lazy" class="clickable-img" /><figcaption>Agent portrait</figcaption></figure>
+              <figure><img src="images/estate-juju-workspace.webp" alt="Juju dedicated workspace concept artwork" loading="lazy" class="clickable-img" /><figcaption>Workspace concept</figcaption></figure>
+            </div>
+            <div class="estate-profile-body"><h4>Juju</h4><p class="estate-role">Operations Manager &amp; Orchestrator</p><p class="estate-profile-domain">Operations · Command Center</p>
+              <dl class="estate-profile-details">
+                <dt>Responsibilities</dt><dd>Coordinates owner requests, plans, priorities, dependencies and specialist assignments.</dd>
+                <dt>Technical capabilities</dt><dd>Structured intake, task routing, persistent plans, assignment and approval records; evidence-based status tracking.</dd>
+                <dt>Operational workflow</dt><dd>Intake → scope and prioritize → delegate → reconcile evidence → escalate.</dd>
+                <dt>Ecosystem integration</dt><dd>Coordinates Sage, Pixel, Muse, Cleo and Onyx; returns decisions and review materials to the owner.</dd>
+                <dt>Governance &amp; boundaries</dt><dd>Bounded assignments and owner approval; cannot authorize its own releases.</dd>
+              </dl>
+            </div>
           </article>
-          <article class="estate-agent">
-            <img src="images/estate-sage.webp" alt="Sage, original Sovereign Estate character concept" loading="lazy" class="clickable-img" />
-            <div><h4>Sage</h4><p class="estate-role">Market &amp; Research Intelligence</p><p>Investigates markets, competitors, trends and opportunities. Synthesizes evidence into briefs and recommendations to support product and business decisions.</p></div>
+          <article id="sage" class="estate-agent estate-profile">
+            <div class="estate-profile-media">
+              <figure><img src="images/estate-sage.webp" alt="Sage character portrait" loading="lazy" class="clickable-img" /><figcaption>Agent portrait</figcaption></figure>
+              <figure><img src="images/estate-sage-workspace.webp" alt="Sage dedicated workspace concept artwork" loading="lazy" class="clickable-img" /><figcaption>Workspace concept</figcaption></figure>
+            </div>
+            <div class="estate-profile-body"><h4>Sage</h4><p class="estate-role">Market &amp; Research Intelligence</p><p class="estate-profile-domain">Research · Knowledge Workspace</p>
+              <dl class="estate-profile-details">
+                <dt>Responsibilities</dt><dd>Researches customer workflows, market trends, competitors, grants and business opportunities.</dd>
+                <dt>Technical capabilities</dt><dd>Source capture, evidence synthesis, comparison tables and structured research briefs; source URLs and access dates when available.</dd>
+                <dt>Operational workflow</dt><dd>Scope question → collect approved evidence → compare findings → document uncertainty → brief.</dd>
+                <dt>Ecosystem integration</dt><dd>Informs Juju’s planning, Pixel’s requirements, Muse’s creative direction and opportunity decisions.</dd>
+                <dt>Governance &amp; boundaries</dt><dd>Distinguishes evidence from assumptions; pilot external research and network access remain restricted.</dd>
+              </dl>
+            </div>
           </article>
-          <article class="estate-agent">
-            <img src="images/estate-pixel.webp" alt="Pixel, original Sovereign Estate character concept" loading="lazy" class="clickable-img" />
-            <div><h4>Pixel</h4><p class="estate-role">Product &amp; Software Engineering</p><p>Turns requirements into product builds, integrations and automation. Plans implementation, tests changes and packages artifacts for review.</p></div>
+          <article id="pixel" class="estate-agent estate-profile">
+            <div class="estate-profile-media">
+              <figure><img src="images/estate-pixel.webp" alt="Pixel character portrait" loading="lazy" class="clickable-img" /><figcaption>Agent portrait</figcaption></figure>
+              <figure><img src="images/estate-pixel-workspace.webp" alt="Pixel dedicated workspace concept artwork" loading="lazy" class="clickable-img" /><figcaption>Workspace concept</figcaption></figure>
+            </div>
+            <div class="estate-profile-body"><h4>Pixel</h4><p class="estate-role">Product &amp; Software Engineering</p><p class="estate-profile-domain">Engineering · Product Workspace</p>
+              <dl class="estate-profile-details">
+                <dt>Responsibilities</dt><dd>Turns approved requirements into prototypes, software changes, integrations and testable deliverables.</dd>
+                <dt>Technical capabilities</dt><dd>Modular web development, versioned migrations, validation, backup/restore, isolated branches, regression testing and artifact receipts.</dd>
+                <dt>Operational workflow</dt><dd>Review requirements → implement scoped change → run checks → package artifacts → hand off.</dd>
+                <dt>Ecosystem integration</dt><dd>Uses Sage’s research and Muse’s designs; sends implementation evidence to Onyx and Juju.</dd>
+                <dt>Governance &amp; boundaries</dt><dd>No unreviewed dependencies, production deployment or self-certification; release remains owner-approved.</dd>
+              </dl>
+            </div>
           </article>
-          <article class="estate-agent">
-            <img src="images/estate-muse.webp" alt="Muse, original Sovereign Estate character concept" loading="lazy" class="clickable-img" />
-            <div><h4>Muse</h4><p class="estate-role">Creative Studio &amp; Art Direction</p><p>Develops visual direction, brand systems, product imagery, content concepts and launch materials across the studio.</p></div>
+          <article id="muse" class="estate-agent estate-profile">
+            <div class="estate-profile-media">
+              <figure><img src="images/estate-muse.webp" alt="Muse character portrait" loading="lazy" class="clickable-img" /><figcaption>Agent portrait</figcaption></figure>
+              <figure><img src="images/estate-muse-workspace.webp" alt="Muse dedicated workspace concept artwork" loading="lazy" class="clickable-img" /><figcaption>Workspace concept</figcaption></figure>
+            </div>
+            <div class="estate-profile-body"><h4>Muse</h4><p class="estate-role">Creative Studio &amp; Art Direction</p><p class="estate-profile-domain">Creative · Design Workspace</p>
+              <dl class="estate-profile-details">
+                <dt>Responsibilities</dt><dd>Develops brand systems, interface concepts, product imagery and campaign direction.</dd>
+                <dt>Technical capabilities</dt><dd>Visual hierarchy, responsive layout, accessibility, original concept development and implementation-ready design specifications.</dd>
+                <dt>Operational workflow</dt><dd>Interpret brief → explore concepts → refine visual direction → deliver specs and prototypes.</dd>
+                <dt>Ecosystem integration</dt><dd>Collaborates with Sage on audience insights, Pixel on implementation and Vera on editorial consistency.</dd>
+                <dt>Governance &amp; boundaries</dt><dd>Concept visuals are not proof of deployed features; publication requires approval.</dd>
+              </dl>
+            </div>
           </article>
-          <article class="estate-agent">
-            <img src="images/estate-cleo.webp" alt="Cleo, original Sovereign Estate character concept" loading="lazy" class="clickable-img" />
-            <div><h4>Cleo</h4><p class="estate-role">Customer Experience &amp; Business Inbox</p><p>Organizes inbound requests, partnership opportunities and customer-support workflows. Drafts responses and routes follow-up needs for approval.</p></div>
+          <article id="cleo" class="estate-agent estate-profile">
+            <div class="estate-profile-media">
+              <figure><img src="images/estate-cleo.webp" alt="Cleo character portrait" loading="lazy" class="clickable-img" /><figcaption>Agent portrait</figcaption></figure>
+              <figure><img src="images/estate-cleo-workspace.webp" alt="Cleo dedicated workspace concept artwork" loading="lazy" class="clickable-img" /><figcaption>Workspace concept</figcaption></figure>
+            </div>
+            <div class="estate-profile-body"><h4>Cleo</h4><p class="estate-role">Customer Experience &amp; Business Inbox</p><p class="estate-profile-domain">Communications · Inbox Workspace</p>
+              <dl class="estate-profile-details">
+                <dt>Responsibilities</dt><dd>Organizes inquiries, partnership opportunities, support requests and customer-facing documentation.</dd>
+                <dt>Technical capabilities</dt><dd>Structured intake, categorization, response drafting, support documentation and claim verification against product behavior.</dd>
+                <dt>Operational workflow</dt><dd>Receive request → classify → draft or route → verify claims → queue for review.</dd>
+                <dt>Ecosystem integration</dt><dd>Routes operational issues to Juju, product issues to Pixel and editorial drafts to Vera.</dd>
+                <dt>Governance &amp; boundaries</dt><dd>Draft-only during the pilot; no unauthorized sending, publication or access to real customer data.</dd>
+              </dl>
+            </div>
           </article>
-          <article class="estate-agent">
-            <img src="images/estate-onyx.webp" alt="Onyx, original Sovereign Estate character concept" loading="lazy" class="clickable-img" />
-            <div><h4>Onyx</h4><p class="estate-role">Security, Privacy &amp; Quality</p><p>Independently reviews evidence, risks, data boundaries and product quality. Flags unsupported claims, security gaps and changes requiring remediation.</p></div>
+          <article id="onyx" class="estate-agent estate-profile">
+            <div class="estate-profile-media">
+              <figure><img src="images/estate-onyx.webp" alt="Onyx character portrait" loading="lazy" class="clickable-img" /><figcaption>Agent portrait</figcaption></figure>
+              <figure><img src="images/estate-onyx-workspace.webp" alt="Onyx dedicated workspace concept artwork" loading="lazy" class="clickable-img" /><figcaption>Workspace concept</figcaption></figure>
+            </div>
+            <div class="estate-profile-body"><h4>Onyx</h4><p class="estate-role">Security, Privacy &amp; Quality</p><p class="estate-profile-domain">Governance · Independent Review Workspace</p>
+              <dl class="estate-profile-details">
+                <dt>Responsibilities</dt><dd>Reviews artifacts independently for security, privacy, accessibility, functionality and evidence quality.</dd>
+                <dt>Technical capabilities</dt><dd>Defensive review, regression checks, migration and offline behavior testing, severity classification and evidence receipts.</dd>
+                <dt>Operational workflow</dt><dd>Inspect artifact → test authorized behavior → classify findings → request remediation → report.</dd>
+                <dt>Ecosystem integration</dt><dd>Reviews Pixel’s deliverables, coordinates findings with Juju, and complements Vera’s editorial review.</dd>
+                <dt>Governance &amp; boundaries</dt><dd>Independent from implementation; rejects unsupported claims and flags critical/high defects before release.</dd>
+              </dl>
+            </div>
           </article>
-          <article class="estate-agent">
-            <img src="images/estate-aurelia.webp" alt="Aurelia, original Sovereign Estate character concept" loading="lazy" class="clickable-img" />
-            <div><h4>Aurelia</h4><p class="estate-role">Financial Intelligence &amp; Portfolio Research</p><p>Evaluates business opportunities, portfolio research and growth scenarios. Produces research and decision support; live financial access and transactions are not enabled.</p></div>
+          <article id="aurelia" class="estate-agent estate-profile">
+            <div class="estate-profile-media">
+              <figure><img src="images/estate-aurelia.webp" alt="Aurelia character portrait" loading="lazy" class="clickable-img" /><figcaption>Agent portrait</figcaption></figure>
+              <figure><img src="images/estate-aurelia-workspace.webp" alt="Aurelia dedicated workspace concept artwork" loading="lazy" class="clickable-img" /><figcaption>Workspace concept</figcaption></figure>
+            </div>
+            <div class="estate-profile-body"><h4>Aurelia</h4><p class="estate-role">Financial Intelligence &amp; Portfolio Research</p><p class="estate-profile-domain">Financial Observatory · Isolated Research Workspace</p>
+              <dl class="estate-profile-details">
+                <dt>Responsibilities</dt><dd>Evaluates supplied portfolio research, opportunity scenarios and financial evidence for founder decision support.</dd>
+                <dt>Technical capabilities</dt><dd>Paper-analysis workflows, assumptions, benchmark comparisons, historical or synthetic research inputs and uncertainty tracking.</dd>
+                <dt>Operational workflow</dt><dd>Founder request → validate inputs → compare scenarios → document uncertainty → return research.</dd>
+                <dt>Ecosystem integration</dt><dd>Founder-invoked research path; independent of Juju’s product-work delegation and execution queue.</dd>
+                <dt>Governance &amp; boundaries</dt><dd>Read-only isolated research; no live accounts, orders, transactions or recurring activity.</dd>
+              </dl>
+            </div>
+          </article>
+          <article id="vera" class="estate-agent estate-profile">
+            <div class="estate-profile-media">
+              <figure><img src="images/estate-vera-salon-portrait.webp" alt="Vera (R6) character portrait" loading="lazy" class="clickable-img" /><figcaption>Agent portrait</figcaption></figure>
+              <figure><img src="images/estate-refinement-salon.webp" alt="Vera (R6) Refinement Salon separate interface concept artwork" loading="lazy" class="clickable-img" /><figcaption>Separate interface concept</figcaption></figure>
+            </div>
+            <div class="estate-profile-body"><h4>Vera (R6)</h4><p class="estate-role">Revamp &amp; Editorial Director</p><p class="estate-profile-domain">The Refinement Salon · Separate Interface</p>
+              <dl class="estate-profile-details">
+                <dt>Responsibilities</dt><dd>Audits drafts, live assets and legacy documentation; resolves structural friction, tone and hierarchy inconsistencies.</dd>
+                <dt>Technical capabilities</dt><dd>Editorial triage, documentation audits, iterative revision, quality criteria and structured publication-ready handoffs.</dd>
+                <dt>Operational workflow</dt><dd>Intake &amp; audit → editorial triage → iterative refinement → final sign-off &amp; handoff.</dd>
+                <dt>Ecosystem integration</dt><dd>Refines outputs from the Estate, complements Onyx’s technical review and returns polished work for owner decisions.</dd>
+                <dt>Governance &amp; boundaries</dt><dd>Dedicated interface; editorial sign-off does not authorize publication. Automated cross-interface integration is still to be validated.</dd>
+              </dl>
+              <p class="estate-profile-extra"><a href="images/estate-vera-profile.webp" target="_blank" rel="noopener">View Vera’s illustrated editorial workflow board</a></p>
+            </div>
           </article>
         </div>
-        <div id="vera" class="estate-subheading"><p class="eyebrow">The Refinement Salon · Dedicated AI Interface</p><h3>Vera (R6) — Revamp &amp; Editorial Director</h3><p>Vera is the Estate's editorial curation, structural polish and systemic refinement specialist. She works through her own dedicated Refinement Salon interface rather than an additional workstation in the main command center.</p></div>
-        <div class="estate-intro">
-          <article class="estate-agent">
-            <img src="images/estate-vera-salon-portrait.webp" alt="Vera R6, the Sovereign Estate Revamp and Editorial Director, reviewing drafts with a golden quill inside the Refinement Salon" loading="lazy" class="clickable-img" style="object-fit:contain;aspect-ratio:3/4;" />
-            <div><h4>Vera (R6)</h4><p class="estate-role">Revamp &amp; Editorial Director</p><p>Reviews drafts and existing assets, resolves workflow and documentation friction, harmonizes tone and hierarchy, and delivers publication-ready handoffs across the Wren Collective.</p></div>
-          </article>
-          <div class="careeros-copy">
-            <figure class="estate-reference">
-              <img src="images/estate-refinement-salon.webp" class="clickable-img" alt="The Refinement Salon, Vera's emerald and gold conservatory editorial workspace concept" loading="lazy" />
-              <figcaption>The Refinement Salon — original workspace concept for Vera's separate interface.</figcaption>
-            </figure>
-            <h3>How Vera operates</h3>
-            <ol class="bullets careeros-list">
-              <li><strong>Intake &amp; Audit:</strong> Reviews raw drafts, live assets and legacy documentation for clarity, tone and alignment with Estate standards.</li>
-              <li><strong>Editorial Triage:</strong> Separates structural fixes (layout, logic and flow) from surface polish (word choice, rhythm and styling).</li>
-              <li><strong>Iterative Refinement:</strong> Tightens prose, harmonizes hierarchy and resolves inconsistencies in the Refinement Salon.</li>
-              <li><strong>Final Sign-Off &amp; Handoff:</strong> Delivers polished, publication-ready outputs back into the Estate ecosystem.</li>
-            </ol>
-            <div class="careeros-badges"><span>Editorial Quality Gate</span><span>Documentation Audit</span><span>Workflow Refinement</span><span>Structured Handoffs</span><span>Separate Interface</span></div>
-            <p><strong>Governance:</strong> Vera's editorial sign-off complements Onyx's independent security and technical quality review; consequential publication decisions remain owner-controlled. Automated cross-interface integration remains to be validated.</p>
-          </div>
-        </div>
-        <figure class="estate-reference" style="margin-top:24px;">
-          <img src="images/estate-vera-profile.webp" class="clickable-img" alt="Vera R6 illustrated editorial director profile featuring her responsibilities and four-stage refinement process" loading="lazy" />
-          <figcaption>Vera's illustrated role and editorial workflow board.</figcaption>
-        </figure>
         <div class="bot-workflow-panel">
           <div class="workflow-header"><div><p class="eyebrow">Orchestration &amp; Governance</p><h3>How the Estate works</h3></div><p>Owner direction flows through an auditable coordination layer to specialist execution and back for review.</p></div>
           <div class="bot-flow">
